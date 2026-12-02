@@ -72,7 +72,7 @@ function openDetails(button) {
     modalCategory.textContent = product.category;
     modalTitle.textContent = product.title;
     modalDescription.textContent = product.description;
-    modalContact.href = `https://wa.me/5500000000000?text=${encodeURIComponent(`Olá! Gostaria de saber mais sobre ${product.title}.`)}`;
+    modalContact.href = `https://wa.me/5511984315379?text=${encodeURIComponent(`Olá! Gostaria de saber mais sobre ${product.title}.`)}`;
 
     modalSpecifications.replaceChildren();
     product.specifications.split("|").forEach((specification) => {
