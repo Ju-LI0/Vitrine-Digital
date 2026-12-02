@@ -16,10 +16,19 @@ const modalImage = document.querySelector("#modal-image");
 const modalCategory = document.querySelector("#modal-category");
 const modalTitle = document.querySelector("#modal-title");
 const modalDescription = document.querySelector("#modal-description");
+const modalPrice = document.querySelector("#modal-price");
 const modalSpecifications = document.querySelector("#modal-specifications");
 const modalContact = document.querySelector("#modal-contact");
 
 let activeCategory = "Todos";
+
+productCards.forEach((card) => {
+    const detailsButton = card.querySelector("[data-open-modal]");
+    const price = document.createElement("p");
+    price.className = "product-price";
+    price.textContent = detailsButton.dataset.price;
+    card.querySelector(".product-body > p").insertAdjacentElement("afterend", price);
+});
 
 function normalizeText(text) {
     return text
@@ -72,6 +81,7 @@ function openDetails(button) {
     modalCategory.textContent = product.category;
     modalTitle.textContent = product.title;
     modalDescription.textContent = product.description;
+    modalPrice.textContent = product.price;
     modalContact.href = `https://wa.me/5511984315379?text=${encodeURIComponent(`Olá! Gostaria de saber mais sobre ${product.title}.`)}`;
 
     modalSpecifications.replaceChildren();
