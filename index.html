@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo online de cosmédicos por especialidade.">
+    <title>Cosmédicos | Catálogo Online</title>
+
+    <!-- Tipografia moderna. Remova este link se preferir usar uma fonte local. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#catalogo">Pular para o catálogo</a>
+
+    <!-- ==================== CABEÇALHO ==================== -->
+    <header class="site-header">
+        <div class="container header-top">
+            <a class="brand" href="index.html" aria-label="Página inicial do catálogo de cosmédicos">
+                <span class="brand-mark" aria-hidden="true">C</span>
+                <span>
+                    <strong>Cosmédicos</strong>
+                    <small>catálogo profissional</small>
+                </span>
+            </a>
+
+            <div class="header-actions">
+                <a class="header-contact" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+                    Fale conosco <span aria-hidden="true">↗</span>
+                </a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="category-nav">
+                    <span></span><span></span><span></span>
+                    <span class="sr-only">Abrir menu</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="container header-content">
+            <div class="hero-copy">
+                <p class="eyebrow">Catálogo de cosmédicos</p>
+                <h1>Conheça nossas soluções por especialidade.</h1>
+                <p class="hero-description">Encontre o cosmédico ideal para sua área de atuação e consulte nossa equipe para conhecer cada detalhe.</p>
+            </div>
+
+            <label class="search-box" for="search-input">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <span class="sr-only">Buscar no catálogo</span>
+                <input id="search-input" type="search" placeholder="Buscar cosmédico ou especialidade..." autocomplete="off">
+                <kbd>⌘ K</kbd>
+            </label>
+        </div>
+
+        <!-- Navegação de categorias/filtros -->
+        <nav class="category-nav" id="category-nav" aria-label="Filtrar por especialidade">
+            <div class="container category-list">
+                <button class="category-button is-active" type="button" data-category="Todos" aria-pressed="true">Todos</button>
+                <button class="category-button" type="button" data-category="Dermatologia" aria-pressed="false">Dermatologia</button>
+                <button class="category-button" type="button" data-category="Estética Facial" aria-pressed="false">Estética facial</button>
+                <button class="category-button" type="button" data-category="Tricologia" aria-pressed="false">Tricologia</button>
+                <button class="category-button" type="button" data-category="Odontologia" aria-pressed="false">Odontologia</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== VITRINE PRINCIPAL ==================== -->
+    <main id="catalogo" class="container main-content">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">Cosmédicos</p>
+                <h2>Soluções por especialidade</h2>
+            </div>
+            <p class="results-count" id="results-count" aria-live="polite">4 itens encontrados</p>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <!--
+                MODELO DE CARD:
+                Duplique este bloco para adicionar um novo produto.
+                Substitua a imagem, especialidade, título, resumo e os atributos data-*.
+                Os atributos data-* alimentam automaticamente o modal de detalhes.
+            -->
+
+            <!-- Cosmédico 1: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Dermatologia" data-search="dermatologia renovação barreira cutânea cuidado pele dermocosmético">
+                <div class="product-image-wrap">
+                    <!-- INSIRA SUA IMAGEM AQUI: assets/img/nome-da-sua-imagem.jpg -->
+                    <img class="product-image" src="assets/img/Produto 1.jpeg" alt="Cosmédico para cuidados dermatológicos" loading="lazy">
+                    <span class="product-category">Dermatologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Renovador Dermal</h3>
+                    <p>Cosmédico desenvolvido para rotinas de cuidado e renovação da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 1.jpeg"
+                        data-alt="Cosmédico para cuidados dermatológicos"
+                        data-category="Dermatologia"
+                        data-title="Renovador Dermal"
+                        data-description="Cosmédico de uso profissional para protocolos de renovação e cuidado da pele."
+                        data-specifications="Especialidade: Dermatologia|Uso profissional|Protocolo facial|Textura de fácil aplicação">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 2: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Estética Facial" data-search="estética facial revitalização hidratação viço pele cosmédico">
+                <div class="product-image-wrap">
+                    <!-- INSIRA SUA IMAGEM AQUI: assets/img/nome-da-sua-imagem.jpg -->
+                    <img class="product-image" src="assets/img/Produto 10.jpeg" alt="Cosmédico para estética facial" loading="lazy">
+                    <span class="product-category">Estética facial</span>
+                </div>
+                <div class="product-body">
+                    <h3>Revitalizante Facial</h3>
+                    <p>Fórmula para complementar protocolos de hidratação e revitalização facial.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 10.jpeg"
+                        data-alt="Cosmédico para estética facial"
+                        data-category="Estética Facial"
+                        data-title="Revitalizante Facial"
+                        data-description="Cosmédico para complementar protocolos faciais de hidratação e revitalização."
+                        data-specifications="Especialidade: Estética facial|Ação revitalizante|Uso em protocolos|Aplicação facial">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 3: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Tricologia" data-search="tricologia couro cabeludo cabelo tratamento capilar cosmédico">
+                <div class="product-image-wrap">
+                    <!-- INSIRA SUA IMAGEM AQUI: assets/img/nome-da-sua-imagem.jpg -->
+                    <img class="product-image" src="assets/img/Porduto 13.jpeg" alt="Cosmédico para cuidados de tricologia" loading="lazy">
+                    <span class="product-category">Tricologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Complexo Capilar</h3>
+                    <p>Cosmédico para protocolos voltados ao couro cabeludo e aos fios.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Porduto 13.jpeg"
+                        data-alt="Cosmédico para cuidados de tricologia"
+                        data-category="Tricologia"
+                        data-title="Complexo Capilar"
+                        data-description="Cosmédico desenvolvido para integrar protocolos profissionais de cuidado capilar."
+                        data-specifications="Especialidade: Tricologia|Cuidado capilar|Uso profissional|Aplicação direcionada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 4: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Odontologia" data-search="odontologia clareamento higiene oral sorriso cosmédico">
+                <div class="product-image-wrap">
+                    <!-- INSIRA SUA IMAGEM AQUI: assets/img/nome-da-sua-imagem.jpg -->
+                    <img class="product-image" src="assets/img/Produto 14.jpeg" alt="Cosmédico para odontologia" loading="lazy">
+                    <span class="product-category">Odontologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Gel de Clareamento</h3>
+                    <p>Cosmédico para complementar protocolos profissionais de estética oral.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 14.jpeg"
+                        data-alt="Cosmédico para odontologia"
+                        data-category="Odontologia"
+                        data-title="Gel de Clareamento"
+                        data-description="Cosmédico para integrar protocolos profissionais de clareamento e estética oral."
+                        data-specifications="Especialidade: Odontologia|Uso profissional|Protocolo estético|Aplicação controlada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 5: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Dermatologia" data-search="dermatologia proteção pele cuidado facial cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 2.jpeg" alt="Cosmédico para dermatologia" loading="lazy">
+                    <span class="product-category">Dermatologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Protetor Dermal</h3>
+                    <p>Cosmédico para complementar rotinas profissionais de cuidado e proteção da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 2.jpeg" data-alt="Cosmédico para dermatologia"
+                        data-category="Dermatologia" data-title="Protetor Dermal"
+                        data-description="Cosmédico para complementar protocolos profissionais de cuidado e proteção da pele."
+                        data-specifications="Especialidade: Dermatologia|Uso profissional|Cuidado facial|Aplicação prática">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 6: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Estética Facial" data-search="estética facial máscara revitalização hidratação cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 3.jpeg" alt="Cosmédico para estética facial" loading="lazy">
+                    <span class="product-category">Estética facial</span>
+                </div>
+                <div class="product-body">
+                    <h3>Máscara Revitalizante</h3>
+                    <p>Cosmédico para finalizar protocolos faciais com sensação de hidratação.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 3.jpeg" data-alt="Cosmédico para estética facial"
+                        data-category="Estética Facial" data-title="Máscara Revitalizante"
+                        data-description="Cosmédico para finalizar protocolos faciais com uma experiência de hidratação e conforto."
+                        data-specifications="Especialidade: Estética facial|Ação revitalizante|Uso em protocolos|Aplicação facial">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 7: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Tricologia" data-search="tricologia tônico capilar couro cabeludo fios cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 4.jpeg" alt="Cosmédico para tricologia" loading="lazy">
+                    <span class="product-category">Tricologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Tônico Capilar</h3>
+                    <p>Cosmédico para integrar protocolos de cuidado do couro cabeludo e dos fios.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 4.jpeg" data-alt="Cosmédico para tricologia"
+                        data-category="Tricologia" data-title="Tônico Capilar"
+                        data-description="Cosmédico para integrar protocolos profissionais de cuidado do couro cabeludo e dos fios."
+                        data-specifications="Especialidade: Tricologia|Cuidado capilar|Uso profissional|Aplicação direcionada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 8: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Odontologia" data-search="odontologia dessensibilizante dentes cuidado oral cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 5.jpeg" alt="Cosmédico para odontologia" loading="lazy">
+                    <span class="product-category">Odontologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Gel Desensibilizante</h3>
+                    <p>Cosmédico para complementar protocolos de cuidado e conforto oral.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 5.jpeg" data-alt="Cosmédico para odontologia"
+                        data-category="Odontologia" data-title="Gel Desensibilizante"
+                        data-description="Cosmédico para complementar protocolos profissionais de cuidado e conforto oral."
+                        data-specifications="Especialidade: Odontologia|Uso profissional|Protocolo oral|Aplicação controlada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 9: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Dermatologia" data-search="dermatologia seborregulador pele oleosidade cuidado cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 6.jpeg" alt="Cosmédico para dermatologia" loading="lazy">
+                    <span class="product-category">Dermatologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Solução Seborreguladora</h3>
+                    <p>Cosmédico para rotinas profissionais voltadas ao equilíbrio da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 6.jpeg" data-alt="Cosmédico para dermatologia"
+                        data-category="Dermatologia" data-title="Solução Seborreguladora"
+                        data-description="Cosmédico para integrar rotinas profissionais voltadas ao equilíbrio e cuidado da pele."
+                        data-specifications="Especialidade: Dermatologia|Uso profissional|Cuidado facial|Textura leve">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 10: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Estética Facial" data-search="estética facial peeling renovação pele protocolo cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 7.jpeg" alt="Cosmédico para estética facial" loading="lazy">
+                    <span class="product-category">Estética facial</span>
+                </div>
+                <div class="product-body">
+                    <h3>Peeling Facial</h3>
+                    <p>Cosmédico para protocolos faciais de renovação e uniformização da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 7.jpeg" data-alt="Cosmédico para estética facial"
+                        data-category="Estética Facial" data-title="Peeling Facial"
+                        data-description="Cosmédico para integrar protocolos faciais profissionais de renovação da pele."
+                        data-specifications="Especialidade: Estética facial|Ação renovadora|Uso em protocolos|Aplicação profissional">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 11: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Tricologia" data-search="tricologia máscara capilar hidratação fios tratamento cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 8.jpeg" alt="Cosmédico para tricologia" loading="lazy">
+                    <span class="product-category">Tricologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Máscara Capilar</h3>
+                    <p>Cosmédico para complementar protocolos de tratamento e cuidado dos fios.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 8.jpeg" data-alt="Cosmédico para tricologia"
+                        data-category="Tricologia" data-title="Máscara Capilar"
+                        data-description="Cosmédico para complementar protocolos profissionais de tratamento e cuidado dos fios."
+                        data-specifications="Especialidade: Tricologia|Cuidado capilar|Uso profissional|Aplicação nos fios">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 12: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Odontologia" data-search="odontologia solução oral higiene sorriso cuidado cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 9.jpeg" alt="Cosmédico para odontologia" loading="lazy">
+                    <span class="product-category">Odontologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Solução Oral</h3>
+                    <p>Cosmédico para complementar rotinas profissionais de cuidado e higiene oral.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 9.jpeg" data-alt="Cosmédico para odontologia"
+                        data-category="Odontologia" data-title="Solução Oral"
+                        data-description="Cosmédico para complementar rotinas profissionais de cuidado e higiene oral."
+                        data-specifications="Especialidade: Odontologia|Uso profissional|Cuidado oral|Aplicação orientada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 13: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Dermatologia" data-search="dermatologia hidratante reparador barreira pele cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 11.jpeg" alt="Cosmédico para dermatologia" loading="lazy">
+                    <span class="product-category">Dermatologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Hidratante Reparador</h3>
+                    <p>Cosmédico para apoiar protocolos de hidratação e cuidado da barreira da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 11.jpeg" data-alt="Cosmédico para dermatologia"
+                        data-category="Dermatologia" data-title="Hidratante Reparador"
+                        data-description="Cosmédico para apoiar protocolos profissionais de hidratação e cuidado da barreira da pele."
+                        data-specifications="Especialidade: Dermatologia|Ação hidratante|Uso profissional|Aplicação facial">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 14: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Estética Facial" data-search="estética facial concentrado iluminador viço pele cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 12.jpeg" alt="Cosmédico para estética facial" loading="lazy">
+                    <span class="product-category">Estética facial</span>
+                </div>
+                <div class="product-body">
+                    <h3>Concentrado Iluminador</h3>
+                    <p>Cosmédico para protocolos faciais que valorizam viço e aparência uniforme.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 12.jpeg" data-alt="Cosmédico para estética facial"
+                        data-category="Estética Facial" data-title="Concentrado Iluminador"
+                        data-description="Cosmédico para integrar protocolos faciais que valorizam viço e aparência uniforme."
+                        data-specifications="Especialidade: Estética facial|Ação iluminadora|Uso em protocolos|Aplicação facial">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 15: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Tricologia" data-search="tricologia sérum couro cabeludo fortalecimento capilar cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 15.jpeg" alt="Cosmédico para tricologia" loading="lazy">
+                    <span class="product-category">Tricologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Sérum Capilar</h3>
+                    <p>Cosmédico para protocolos direcionados de cuidado do couro cabeludo.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 15.jpeg" data-alt="Cosmédico para tricologia"
+                        data-category="Tricologia" data-title="Sérum Capilar"
+                        data-description="Cosmédico para integrar protocolos profissionais de cuidado direcionado do couro cabeludo."
+                        data-specifications="Especialidade: Tricologia|Cuidado capilar|Uso profissional|Aplicação no couro cabeludo">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 16: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Odontologia" data-search="odontologia gel pós procedimento cuidado oral cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 16.jpeg" alt="Cosmédico para odontologia" loading="lazy">
+                    <span class="product-category">Odontologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Gel Pós-Procedimento</h3>
+                    <p>Cosmédico para complementar o cuidado oral após protocolos profissionais.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 16.jpeg" data-alt="Cosmédico para odontologia"
+                        data-category="Odontologia" data-title="Gel Pós-Procedimento"
+                        data-description="Cosmédico para complementar o cuidado oral após protocolos profissionais."
+                        data-specifications="Especialidade: Odontologia|Uso profissional|Cuidado oral|Aplicação orientada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 17: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Dermatologia" data-search="dermatologia emulsão calmante pele sensível cuidado cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 17.jpeg" alt="Cosmédico para dermatologia" loading="lazy">
+                    <span class="product-category">Dermatologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Emulsão Calmante</h3>
+                    <p>Cosmédico para rotinas profissionais de conforto e cuidado da pele.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 17.jpeg" data-alt="Cosmédico para dermatologia"
+                        data-category="Dermatologia" data-title="Emulsão Calmante"
+                        data-description="Cosmédico para complementar rotinas profissionais de conforto e cuidado da pele."
+                        data-specifications="Especialidade: Dermatologia|Ação calmante|Uso profissional|Textura confortável">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 18: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Estética Facial" data-search="estética facial fluido firmador firmeza pele cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 18.jpeg" alt="Cosmédico para estética facial" loading="lazy">
+                    <span class="product-category">Estética facial</span>
+                </div>
+                <div class="product-body">
+                    <h3>Fluido Firmador</h3>
+                    <p>Cosmédico para complementar protocolos faciais de firmeza e cuidado.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 18.jpeg" data-alt="Cosmédico para estética facial"
+                        data-category="Estética Facial" data-title="Fluido Firmador"
+                        data-description="Cosmédico para complementar protocolos faciais de firmeza e cuidado profissional."
+                        data-specifications="Especialidade: Estética facial|Ação firmadora|Uso em protocolos|Aplicação facial">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 19: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Tricologia" data-search="tricologia loção fortalecedora cabelo couro cabeludo cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/produto 19.jpeg" alt="Cosmédico para tricologia" loading="lazy">
+                    <span class="product-category">Tricologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Loção Fortalecedora</h3>
+                    <p>Cosmédico para integrar protocolos profissionais de cuidado capilar.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/produto 19.jpeg" data-alt="Cosmédico para tricologia"
+                        data-category="Tricologia" data-title="Loção Fortalecedora"
+                        data-description="Cosmédico para integrar protocolos profissionais de cuidado e fortalecimento capilar."
+                        data-specifications="Especialidade: Tricologia|Cuidado capilar|Uso profissional|Aplicação direcionada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Cosmédico 20: troque a imagem e os textos pelos dados da sua marca. -->
+            <article class="product-card" data-product-card data-category="Odontologia" data-search="odontologia gel manutenção sorriso cuidado oral cosmédico">
+                <div class="product-image-wrap">
+                    <img class="product-image" src="assets/img/Produto 20.jpeg" alt="Cosmédico para odontologia" loading="lazy">
+                    <span class="product-category">Odontologia</span>
+                </div>
+                <div class="product-body">
+                    <h3>Gel de Manutenção</h3>
+                    <p>Cosmédico para complementar rotinas profissionais de cuidado e manutenção oral.</p>
+                    <button class="details-button" type="button" data-open-modal aria-haspopup="dialog"
+                        data-image="assets/img/Produto 20.jpeg" data-alt="Cosmédico para odontologia"
+                        data-category="Odontologia" data-title="Gel de Manutenção"
+                        data-description="Cosmédico para complementar rotinas profissionais de cuidado e manutenção oral."
+                        data-specifications="Especialidade: Odontologia|Uso profissional|Cuidado oral|Aplicação orientada">
+                        Ver detalhes <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+            </article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-icon" aria-hidden="true">⌕</span>
+            <h3>Nenhum cosmédico encontrado</h3>
+            <p>Tente buscar outro termo ou selecione uma especialidade diferente.</p>
+            <button class="text-button" type="button" id="clear-filters">Limpar filtros</button>
+        </div>
+    </main>
+
+    <!-- ==================== MODAL DE DETALHES ==================== -->
+    <dialog class="details-modal" id="details-modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" type="button" data-close-modal aria-label="Fechar detalhes">&times;</button>
+            <div class="modal-layout">
+                <div class="modal-image-wrap">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <span class="product-category" id="modal-category"></span>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-description"></p>
+                    <div class="specifications">
+                        <h3>Especificações</h3>
+                        <ul id="modal-specifications"></ul>
+                    </div>
+                    <a class="primary-button" id="modal-contact" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+                        Solicitar informações <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- ==================== RODAPÉ ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand-footer" href="index.html" aria-label="Página inicial do catálogo de cosmédicos">
+                    <span class="brand-mark" aria-hidden="true">C</span>
+                    <span><strong>Cosmédicos</strong><small>catálogo profissional</small></span>
+                </a>
+                <p class="footer-note">Cosmédicos selecionados para diferentes especialidades profissionais.</p>
+            </div>
+            <div>
+                <h3>Atendimento</h3>
+                <a href="mailto:contato@suaempresa.com">contato@suaempresa.com</a>
+                <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+            <div>
+                <h3>Redes sociais</h3>
+                <!-- Substitua os links abaixo pelas redes da sua marca. -->
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Pinterest">Pinterest</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>&copy; 2026 Cosmédicos. Todos os direitos reservados.</span>
+            <span>Conhecimento para escolher melhor.</span>
+        </div>
+    </footer>
+</body>
+
+</html>
