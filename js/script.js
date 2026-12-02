@@ -10,6 +10,7 @@ const emptyState = document.querySelector("#empty-state");
 const clearFiltersButton = document.querySelector("#clear-filters");
 const menuToggle = document.querySelector(".menu-toggle");
 const categoryNav = document.querySelector("#category-nav");
+const menuLabel = menuToggle.querySelector(".sr-only");
 
 const detailsModal = document.querySelector("#details-modal");
 const modalImage = document.querySelector("#modal-image");
@@ -107,7 +108,15 @@ function closeDetails() {
 }
 
 categoryButtons.forEach((button) => {
-    button.addEventListener("click", () => setActiveCategory(button));
+    button.addEventListener("click", () => {
+        setActiveCategory(button);
+
+        if (window.matchMedia("(max-width: 720px)").matches) {
+            categoryNav.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuLabel.textContent = "Abrir categorias";
+        }
+    });
 });
 
 searchInput.addEventListener("input", updateResults);
@@ -134,8 +143,10 @@ document.addEventListener("keydown", (event) => {
 
 menuToggle.addEventListener("click", () => {
     const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-    categoryNav.classList.toggle("is-collapsed", isExpanded);
+    const shouldExpand = !isExpanded;
+    menuToggle.setAttribute("aria-expanded", String(shouldExpand));
+    categoryNav.classList.toggle("is-open", shouldExpand);
+    menuLabel.textContent = shouldExpand ? "Fechar categorias" : "Abrir categorias";
 });
 
 updateResults();
